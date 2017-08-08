@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "77c236e5_db1936a0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1119929
+      },
+      "writtenOn": "2017-08-08T12:09:56Z",
+      "side": 1,
+      "message": "Please explain why this is needed. From my current look at the code, it looks like this is just working around some real issues somewhere else.",
+      "revId": "f90e3d2fef3d443552df8fae68f82a46c12cdfac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
