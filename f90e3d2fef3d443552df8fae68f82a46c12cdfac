@@ -16,6 +16,24 @@
       "revId": "f90e3d2fef3d443552df8fae68f82a46c12cdfac",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "97a788d3_3f802343",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1223509
+      },
+      "writtenOn": "2017-08-09T02:42:47Z",
+      "side": 1,
+      "message": "If we did not clear the rect info, once user did not re-configure some rect, some rect in the whole pipe will use previous value, it may cause wrong graph config.",
+      "parentUuid": "77c236e5_db1936a0",
+      "revId": "f90e3d2fef3d443552df8fae68f82a46c12cdfac",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
