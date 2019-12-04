@@ -16,6 +16,24 @@
       "revId": "d455ed87d179669f174a4bcd0447c4fc7bd15e71",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3b02eaf8_f4490abc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1141149
+      },
+      "writtenOn": "2019-12-04T09:41:50Z",
+      "side": 1,
+      "message": "kukui wont call this function, but tested :)",
+      "parentUuid": "ea70c8f1_6b89d474",
+      "revId": "d455ed87d179669f174a4bcd0447c4fc7bd15e71",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
