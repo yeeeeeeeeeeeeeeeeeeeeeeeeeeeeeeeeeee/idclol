@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b073819c_9868da6e",
+        "filename": "drivers/mtd/spi-nor/spi-nor.c",
+        "patchSetId": 3
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 1129199
+      },
+      "writtenOn": "2021-03-12T05:56:08Z",
+      "side": 0,
+      "message": "One could backport ebe04bfe26dd8 and 17ccd0e487229 to avoid the small conflicts here.",
+      "range": {
+        "startLine": 436,
+        "startChar": 0,
+        "endLine": 439,
+        "endChar": 2
+      },
+      "revId": "fc9e77d82bedfd40cb0f5475157b99b49fe8a31d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
