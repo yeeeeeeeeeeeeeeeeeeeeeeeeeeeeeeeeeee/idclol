@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00167354_f86fa83a",
+        "filename": "drivers/mtd/spi-nor/spi-nor.c",
+        "patchSetId": 5
+      },
+      "lineNbr": 1374,
+      "author": {
+        "id": 1129199
+      },
+      "writtenOn": "2021-03-12T10:22:01Z",
+      "side": 1,
+      "message": "This should be if (ret) (the CL that you backport fixes that:\n\n@@ -831,11 +834,11 @@ static int spi_nor_write_sr_and_check(struct spi_nor *nor, u8 status_new,\n        if (ret)\n                return ret;\n \n-       ret \u003d spi_nor_read_sr(nor);\n-       if (ret \u003c 0)\n+       ret \u003d spi_nor_read_sr(nor, nor-\u003ebouncebuf);\n+       if (ret)\n                return ret;\n \n-       return ((ret \u0026 mask) !\u003d (status_new \u0026 mask)) ? -EIO : 0;\n+       return ((nor-\u003ebouncebuf[0] \u0026 mask) !\u003d (status_new \u0026 mask)) ? -EIO : 0;\n }",
+      "revId": "d347af9716a294c48a7ec372bfd87a747b6c5f2f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
