@@ -92,6 +92,11 @@ ap_ts_pen_1v8: &i2c4 {
 
 &sdhc_2 {
 	status = "okay";
+	compatible = "qcom,sdm845-bayhub-sdhci", "qcom,sdhci-msm-bayhub-v5"；
+	pwr-gpios = <&tlmm 86 GPIO_ACTIVE_LOW>;
+	use-bayhub-bh201;
+	bh201_sdr50_sela_sw_inject = <0x47F>;
+	bh201_drive_strength = <0x3A314177>;
 };
 
 &secondary_mi2s {
