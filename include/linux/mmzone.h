@@ -395,7 +395,7 @@ void lru_gen_scan_around(struct page_vma_mapped_walk *pvmw);
 
 struct wss_bin {
 	unsigned long idle_age;
-	unsigned long nr_pages;
+	unsigned long nr_pages[ANON_AND_FILE];
 };
 
 struct wss {
