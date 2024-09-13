@@ -33,6 +33,24 @@
       "message": "After reverting this change what are we going to do with https://chromium-review.googlesource.com/c/chromiumos/third_party/kernel/+/5626892 which depends on it ?",
       "revId": "1d4f4b4d2ad07e469d23ede0db6c0009f78054c6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8f0000d_0a827caa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1365249
+      },
+      "writtenOn": "2024-09-13T22:15:01Z",
+      "side": 1,
+      "message": "You\u0027ll probably have to rebase it. I would actually prefer a new approach since this requires AP firmware change:\n\n* If ACPI node exists and PPM flag exists, don\u0027t load the driver.\n* If ACPI node doesn\u0027t exist and PPM flag exists, load the driver.",
+      "parentUuid": "0a219d07_d7b6ef4d",
+      "revId": "1d4f4b4d2ad07e469d23ede0db6c0009f78054c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
