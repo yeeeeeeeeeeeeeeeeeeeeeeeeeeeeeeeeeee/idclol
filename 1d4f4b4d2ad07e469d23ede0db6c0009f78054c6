@@ -16,6 +16,23 @@
       "message": "Hey Abhishek and Lukasz,  \ncan you take a look at this revert? With the ACPI update to cros_ec_ucsi, we don\u0027t need this to load the driver. I am not going to land this as a chromium patch, just +1 if you are alright with this and I will send it out for review upstream.",
       "revId": "1d4f4b4d2ad07e469d23ede0db6c0009f78054c6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a219d07_d7b6ef4d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1498599
+      },
+      "writtenOn": "2024-09-13T19:50:25Z",
+      "side": 1,
+      "message": "After reverting this change what are we going to do with https://chromium-review.googlesource.com/c/chromiumos/third_party/kernel/+/5626892 which depends on it ?",
+      "revId": "1d4f4b4d2ad07e469d23ede0db6c0009f78054c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
