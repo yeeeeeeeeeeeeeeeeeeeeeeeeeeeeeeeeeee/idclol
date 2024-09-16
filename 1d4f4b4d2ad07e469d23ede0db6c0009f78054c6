@@ -51,6 +51,24 @@
       "parentUuid": "0a219d07_d7b6ef4d",
       "revId": "1d4f4b4d2ad07e469d23ede0db6c0009f78054c6",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d94b1f7_e24ada18",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1527433
+      },
+      "writtenOn": "2024-09-16T23:31:46Z",
+      "side": 1,
+      "message": "Updated to load the driver when the PPM flag exists and the ACPI node does not exist. This still will not load the driver if the ACPI node does exist.\n\n\nRegarding https://chromium-review.googlesource.com/c/chromiumos/third_party/kernel/+/5626892, I don\u0027t see a conflict here. That CL has us hotplug the cros_usbpd-charger cells when UCSI is not enabled. This only changes hotplugging behavior when the UCSI PPM is enabled. We will still hotplug the cros_usbpd-charger cells on TCPMV2 platforms and rely on the UCSI psy driver on UCSI patforms.",
+      "parentUuid": "b8f0000d_0a827caa",
+      "revId": "1d4f4b4d2ad07e469d23ede0db6c0009f78054c6",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
